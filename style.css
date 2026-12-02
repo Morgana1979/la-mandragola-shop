@@ -875,3 +875,109 @@ footer small {
     padding: 20px;
   }
 }
+
+/* ATMOSFERA MAGICA ANIMATA */
+
+body {
+  position: relative;
+  isolation: isolate;
+  background: #101713;
+}
+
+/* Bagliori ambientali */
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: -40%;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      ellipse at 20% 30%,
+      rgba(24,61,44,.48),
+      transparent 35%
+    ),
+    radial-gradient(
+      ellipse at 80% 60%,
+      rgba(117,31,40,.20),
+      transparent 35%
+    ),
+    radial-gradient(
+      ellipse at 50% 90%,
+      rgba(185,154,80,.13),
+      transparent 40%
+    );
+  background-size: 180% 180%;
+  animation: alchemyGlow 22s ease-in-out infinite alternate;
+}
+
+/* Particelle e luce dorata */
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+  opacity: .20;
+  background-image:
+    radial-gradient(circle, rgba(220,190,115,.8) 1px, transparent 2px),
+    radial-gradient(circle, rgba(185,154,80,.5) 1px, transparent 2px),
+    radial-gradient(circle, rgba(220,190,115,.4) 1px, transparent 2px);
+  background-size:
+    170px 190px,
+    260px 230px,
+    330px 300px;
+  background-position:
+    20px 30px,
+    100px 120px,
+    180px 60px;
+  animation: goldenParticles 35s linear infinite;
+}
+
+/* Movimento dei bagliori */
+
+@keyframes alchemyGlow {
+  0% {
+    transform: translate(-3%, -2%) scale(1);
+    filter: hue-rotate(0deg);
+  }
+
+  50% {
+    transform: translate(2%, 3%) scale(1.08);
+    filter: hue-rotate(8deg);
+  }
+
+  100% {
+    transform: translate(-1%, 2%) scale(1.03);
+    filter: hue-rotate(-8deg);
+  }
+}
+
+/* Movimento delle particelle */
+
+@keyframes goldenParticles {
+  from {
+    background-position:
+      20px 30px,
+      100px 120px,
+      180px 60px;
+  }
+
+  to {
+    background-position:
+      20px -500px,
+      100px -650px,
+      180px -400px;
+  }
+}
+
+/* Rispetto delle preferenze di movimento */
+
+@media (prefers-reduced-motion: reduce) {
+  body::before,
+  body::after {
+    animation: none;
+  }
+}
