@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101713">
+  <meta name="description" content="La Mandragola — antica bottega esoterica. Oggetti, rituali, erbe e libri.">
+  <title>La Mandragola | Bottega esoterica</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Crimson+Text:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="topline">✦ OGGETTI, SAPERI E CREAZIONI DELLA MANDRAGOLA ✦</div>
+  <header class="header">
+    <a class="brand" href="#" aria-label="La Mandragola home">
+      <span class="brand-mark">☽</span>
+      <span><strong>LA MANDRAGOLA</strong><small>ANTICA BOTTEGA ESOTERICA</small></span>
+    </a>
+    <nav id="nav">
+      <a href="#shop">Il negozio</a><a href="#biblioteca">La biblioteca</a><a href="#chi-siamo">La bottega</a>
+    </nav>
+    <button class="cart-button" id="cart-open" aria-label="Apri carrello">Carrello <span id="cart-count">0</span></button>
+    <button class="menu-button" id="menu-toggle" aria-label="Apri menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">TRA ERBE, SIMBOLI E ANTICHI SAPERI</p>
+        <h1>Entra nel mondo<br><em>della Mandragola</em></h1>
+        <p class="hero-text">Una bottega dedicata agli oggetti esoterici, alle preparazioni artigianali e alle opere nate dalla nostra ricerca.</p>
+        <a class="gold-button" href="#shop">ESPLORA LA BOTTEGA <span>↗</span></a>
+      </div>
+      <div class="hero-seal"><span>✦</span><b>LA<br>MANDRAGOLA</b><small>IGNIS · TERRA · SPIRITUS</small></div>
+    </section>
+
+    <section class="intro">
+      <span class="ornament">✧ ━━━━━ ✧</span>
+      <h2>Ogni oggetto custodisce una storia</h2>
+      <p>Creazioni, strumenti e testi selezionati con cura. Scopri le collezioni della nostra bottega.</p>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading"><div><p class="eyebrow">LE COLLEZIONI</p><h2>La bottega</h2></div><p class="muted">Una selezione da esplorare</p></div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="Tutti">Tutti</button>
+        <button class="filter" data-category="Incensi e candele">Incensi e candele</button>
+        <button class="filter" data-category="Oli e preparati">Oli e preparati</button>
+        <button class="filter" data-category="Amuleti">Amuleti</button>
+        <button class="filter" data-category="Rituali">Rituali</button>
+        <button class="filter" data-category="Libri">Libri</button>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="library" id="biblioteca">
+      <div class="library-art"><div class="book-emblem">✧</div><span>GRIMORI · STUDI · PRATICHE</span></div>
+      <div class="library-copy"><p class="eyebrow">LE OPERE ORIGINALI</p><h2>La Biblioteca<br><em>della Mandragola</em></h2>
+        <p>Libri ed e-book scritti da noi: ritualistica, tradizioni, erbe, simbolismo e percorsi di approfondimento.</p>
+        <a class="outline-button" href="#shop" data-library-filter>SCOPRI I LIBRI</a>
+      </div>
+    </section>
+
+    <section class="services">
+      <p class="eyebrow">CONOSCENZA E CONSULENZA</p><h2>La pratica incontra il sapere</h2>
+      <div class="service-grid">
+        <article><span>✦</span><h3>Rituali personalizzati</h3><p>Richieste e preparazioni concordate in base alle esigenze del cliente.</p></article>
+        <article><span>☽</span><h3>Kit rituali</h3><p>Strumenti e istruzioni per chi desidera svolgere il percorso in autonomia.</p></article>
+        <article><span>⌘</span><h3>Consulenze</h3><p>Uno spazio dedicato alle letture e agli approfondimenti privati.</p></article>
+      </div>
+    </section>
+
+    <section class="about" id="chi-siamo"><p class="eyebrow">LA NOSTRA BOTTEGA</p><h2>Tradizione, ricerca e creazione</h2><p>La Mandragola riunisce quattro operatori con esperienza nel mondo esoterico. Qui prendono forma preparazioni artigianali, strumenti e pubblicazioni originali.</p></section>
+  </main>
+
+  <footer><div class="footer-brand">☽ LA MANDRAGOLA</div><p>Un'antica bottega, nuove vie da esplorare.</p><small>© <span id="year"></span> La Mandragola — Tutti i diritti riservati</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrello">
+    <div class="drawer-head"><h2>Il tuo carrello</h2><button id="cart-close" aria-label="Chiudi">✕</button></div>
+    <div id="cart-items" class="cart-items"><p class="empty">Il carrello è vuoto.</p></div>
+    <div class="drawer-bottom"><div class="total"><span>Totale dimostrativo</span><strong id="cart-total">€ 0,00</strong></div><p class="notice">Prototipo: il checkout e i pagamenti non sono ancora attivi.</p><button class="gold-button full" id="checkout" disabled>PROCEDI ALL'ORDINE</button></div>
+  </aside>
+  <script src="/app.js"></script>
+</body>
+</html>
