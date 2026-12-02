@@ -981,3 +981,56 @@ body::after {
     animation: none;
   }
 }
+/* SFONDI FOTOGRAFICI DELLE SEZIONI */
+
+.hero {
+  background:
+    linear-gradient(90deg, rgba(8,13,10,.91), rgba(8,13,10,.62)),
+    url('/La%20mandragola%20.png') center / cover no-repeat;
+}
+
+.intro {
+  background:
+    linear-gradient(rgba(10,16,12,.78), rgba(10,16,12,.84)),
+    url('/Antico%20sapere.png') center / cover no-repeat;
+}
+
+.shop-section {
+  background:
+    linear-gradient(rgba(10,17,13,.88), rgba(10,17,13,.92)),
+    url('/Negozio%20.png') center / cover no-repeat;
+}
+
+.library {
+  background:
+    linear-gradient(rgba(8,13,10,.78), rgba(8,13,10,.86)),
+    url('/Lo%20studio.png') center / cover no-repeat;
+}
+
+.library-art {
+  background: transparent;
+}
+
+.services {
+  background:
+    linear-gradient(rgba(8,13,10,.82), rgba(8,13,10,.88)),
+    url('/Preparazioni.png') center / cover no-repeat;
+}
+
+.service-grid article:nth-child(3) {
+  background:
+    linear-gradient(rgba(10,17,13,.78), rgba(10,17,13,.88)),
+    url('/Consulenze.png') center / cover no-repeat;
+}
+
+.about {
+  background:
+    linear-gradient(rgba(10,17,13,.80), rgba(10,17,13,.88)),
+    url('/Bottega.png') center / cover no-repeat;
+}
+
+footer {
+  background:
+    linear-gradient(rgba(8,13,10,.82), rgba(8,13,10,.92)),
+    url('/Bottega%202.png') center / cover no-repeat;
+}
