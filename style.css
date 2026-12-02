@@ -1079,3 +1079,14 @@ footer {
     font-size: 8px;
   }
 }
+/* FORZA VISUALIZZAZIONE LOGO */
+.header .brand img.brand-logo {
+  display: inline-block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  width: 55px !important;
+  height: 55px !important;
+  min-width: 55px !important;
+  object-fit: contain !important;
+  flex-shrink: 0 !important;
+}
