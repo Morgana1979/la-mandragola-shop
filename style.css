@@ -1034,3 +1034,42 @@ footer {
     linear-gradient(rgba(8,13,10,.82), rgba(8,13,10,.92)),
     url('/Bottega%202.png') center / cover no-repeat;
 }
+/* DIMENSIONI LOGO */
+.header .brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header .brand-logo {
+  width: 58px;
+  height: 58px;
+  max-width: 58px;
+  object-fit: contain;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.header .brand strong {
+  font-size: 19px;
+}
+
+.header .brand small {
+  font-size: 9px;
+}
+
+@media (max-width: 600px) {
+  .header .brand-logo {
+    width: 42px;
+    height: 42px;
+    max-width: 42px;
+  }
+
+  .header .brand strong {
+    font-size: 15px;
+  }
+
+  .header .brand small {
+    font-size: 8px;
+  }
+}
