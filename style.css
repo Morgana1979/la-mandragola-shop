@@ -1021,3 +1021,20 @@ footer small {
     max-width: 36px !important;
   }
 }
+.header .brand-contact img.brand-logo {
+  width: 32px !important;
+  height: 32px !important;
+  min-width: 32px !important;
+  max-width: 32px !important;
+  object-fit: contain !important;
+  display: block !important;
+}
+
+@media (max-width: 620px) {
+  .header .brand-contact img.brand-logo {
+    width: 30px !important;
+    height: 30px !important;
+    min-width: 30px !important;
+    max-width: 30px !important;
+  }
+}
