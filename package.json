@@ -1,0 +1,9 @@
+{
+  "name": "la-mandragola-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prima versione dello shop online La Mandragola",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2" }
+}
