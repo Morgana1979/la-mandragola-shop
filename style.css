@@ -989,3 +989,35 @@ footer small {
     padding: 20px;
   }
 }
+/* LOGO CONTATTI */
+.header .brand-contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.header .brand-contact .brand-logo {
+  display: block;
+  width: 44px !important;
+  height: 44px !important;
+  min-width: 44px !important;
+  max-width: 44px !important;
+  object-fit: contain;
+  border-radius: 50%;
+  transition: transform .25s ease;
+}
+
+.header .brand-contact:hover .brand-logo {
+  transform: scale(1.08);
+}
+
+@media (max-width: 620px) {
+  .header .brand-contact .brand-logo {
+    width: 36px !important;
+    height: 36px !important;
+    min-width: 36px !important;
+    max-width: 36px !important;
+  }
+}
